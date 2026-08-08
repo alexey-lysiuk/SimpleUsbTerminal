@@ -14,7 +14,7 @@ jobs:
       uses: actions/setup-java@v5
       with:
         java-version: '17'
-        distribution: 'temurin'
+        distribution: temurin
         cache: gradle
 
     # - name: Grant execute permission for gradlew
@@ -25,3 +25,7 @@ jobs:
 
     - name: List directories
       run: ls -lR
+
+    - uses: actions/upload-artifact@v7
+      with:
+        path: app/build/outputs/apk/release
