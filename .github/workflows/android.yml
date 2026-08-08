@@ -23,6 +23,7 @@ jobs:
     - name: List directories
       run: ls -lR
 
-    # - uses: actions/upload-artifact@v7
-    #   with:
-    #     path: app/build/outputs/apk/release
+    - uses: actions/upload-artifact@v7
+      with:
+        # path: app/build/outputs/apk/release
+        path: app/build/outputs/apk/debug
