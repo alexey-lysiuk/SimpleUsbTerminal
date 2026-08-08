@@ -9,6 +9,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v7
+    
     - name: set up JDK
       uses: actions/setup-java@v5
       with:
@@ -16,7 +17,11 @@ jobs:
         distribution: 'temurin'
         cache: gradle
 
-    - name: Grant execute permission for gradlew
-      run: chmod +x gradlew
+    # - name: Grant execute permission for gradlew
+    #   run: chmod +x gradlew
+    
     - name: Build with Gradle
-      run: ./gradlew build
+      run: ./gradlew assembleRelease
+
+    - name: List directories
+      run: ls -lR
